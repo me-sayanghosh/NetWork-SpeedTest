@@ -1,0 +1,2 @@
+timestamp,scenario,run_in_scenario,run,threads,burst,parallel,avg_mbps,peak_mbps,min_mbps,std_mbps,stability_pct
+2026-06-03T20:53:53.519262+00:00,fast,1,1,16,3,2,61.000000924439355,75.82860827267712,33.71753195742732,19.315963847241008,68.33448597620895
